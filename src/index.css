@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --card: hsl(60, 5%, 80%);
+    --ring: hsl(0, 0%, 20%);
+    --input: hsl(60, 5%, 75%);
+    --muted: hsl(60, 2%, 75%);
+    --accent: hsl(35, 20%, 50%);
+    --border: hsl(0, 0%, 60%);
+    --radius: 0rem;
+    --chart-1: hsl(0, 0%, 30%);
+    --chart-2: hsl(200, 15%, 45%);
+    --chart-3: hsl(35, 15%, 45%);
+    --chart-4: hsl(160, 10%, 40%);
+    --chart-5: hsl(280, 5%, 45%);
+    --popover: hsl(60, 5%, 85%);
+    --primary: hsl(0, 0%, 20%);
+    --sidebar: hsl(60, 5%, 82%);
+    --spacing: 0.25rem;
+    --font-mono: 'Fira Code', 'Courier New', monospace;
+    --font-sans: ui-monospace, 'Cascadia Mono', 'Source Code Pro', Menlo, monospace;
+    --secondary: hsl(200, 10%, 40%);
+    --background: hsl(60, 5%, 85%);
+    --font-serif: Georgia, serif;
+    --foreground: hsl(0, 0%, 15%);
+    --destructive: hsl(0, 50%, 40%);
+    --shadow-blur: 0px;
+    --shadow-color: rgba(0,0,0,0.2);
+    --sidebar-ring: hsl(0, 0%, 20%);
+    --shadow-spread: 0px;
+    --letter-spacing: 0.02em;
+    --shadow-opacity: 0.5;
+    --sidebar-accent: hsl(60, 5%, 75%);
+    --sidebar-border: hsl(0, 0%, 70%);
+    --card-foreground: hsl(0, 0%, 10%);
+    --shadow-offset-x: 4px;
+    --shadow-offset-y: 4px;
+    --sidebar-primary: hsl(0, 0%, 20%);
+    --muted-foreground: hsl(0, 0%, 40%);
+    --accent-foreground: hsl(60, 5%, 10%);
+    --popover-foreground: hsl(0, 0%, 15%);
+    --primary-foreground: hsl(60, 5%, 95%);
+    --sidebar-foreground: hsl(0, 0%, 20%);
+    --secondary-foreground: hsl(60, 5%, 95%);
+    --destructive-foreground: hsl(0, 0%, 100%);
+    --sidebar-accent-foreground: hsl(0, 0%, 10%);
+    --sidebar-primary-foreground: hsl(60, 5%, 95%);
+  }
+
+  .dark {
+    --card: hsl(240, 10%, 8%);
+    --ring: hsl(180, 20%, 60%);
+    --input: hsl(240, 10%, 10%);
+    --muted: hsl(240, 10%, 12%);
+    --accent: hsl(280, 20%, 20%);
+    --border: hsl(240, 5%, 15%);
+    --radius: 0rem;
+    --chart-1: hsl(180, 30%, 50%);
+    --chart-2: hsl(280, 30%, 50%);
+    --chart-3: hsl(320, 30%, 50%);
+    --chart-4: hsl(40, 30%, 50%);
+    --chart-5: hsl(0, 30%, 50%);
+    --popover: hsl(240, 10%, 5%);
+    --primary: hsl(180, 20%, 60%);
+    --sidebar: hsl(240, 10%, 4%);
+    --spacing: 0.25rem;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'IBM Plex Mono', 'Ubuntu Mono', 'Consolas', monospace;
+    --secondary: hsl(260, 15%, 15%);
+    --background: hsl(240, 10%, 6%);
+    --font-serif: serif;
+    --foreground: hsl(180, 5%, 70%);
+    --destructive: hsl(0, 60%, 30%);
+    --shadow-blur: 0px;
+    --shadow-color: rgba(0,0,0,1);
+    --sidebar-ring: hsl(180, 20%, 60%);
+    --shadow-spread: 1px;
+    --letter-spacing: -0.01em;
+    --shadow-opacity: 1;
+    --sidebar-accent: hsl(240, 10%, 12%);
+    --sidebar-border: hsl(240, 5%, 12%);
+    --card-foreground: hsl(180, 5%, 80%);
+    --shadow-offset-x: 2px;
+    --shadow-offset-y: 2px;
+    --sidebar-primary: hsl(180, 20%, 60%);
+    --muted-foreground: hsl(240, 5%, 45%);
+    --accent-foreground: hsl(280, 50%, 80%);
+    --popover-foreground: hsl(180, 5%, 75%);
+    --primary-foreground: hsl(240, 20%, 5%);
+    --sidebar-foreground: hsl(180, 5%, 60%);
+    --secondary-foreground: hsl(180, 5%, 85%);
+    --destructive-foreground: hsl(0, 0%, 95%);
+    --sidebar-accent-foreground: hsl(180, 10%, 90%);
+    --sidebar-primary-foreground: hsl(240, 20%, 5%);
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background: var(--card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+  }
+
+  .glow-theme {
+    box-shadow: 0 0 30px -5px rgba(92, 178, 178, 0.3);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 30px -5px rgba(138, 75, 175, 0.3);
+  }
+
+  .bg-grid-pattern {
+    background-size: 32px 32px;
+    background-image: 
+      linear-gradient(to right, rgba(147, 197, 197, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(147, 197, 197, 0.05) 1px, transparent 1px);
+  }
+}
+
+/* Custom Scrollbar styled for css.md color scheme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ring);
+}
